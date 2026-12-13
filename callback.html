@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Login complete - GTA6 Clips Studio</title>
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:48px auto;padding:0 20px;line-height:1.6;color:#1a1030}code{display:block;word-break:break-all;background:#f3eefb;padding:12px;border-radius:8px}</style></head><body>
+<h1>Login complete</h1>
+<p>Copy the whole web address from your browser's address bar and paste it into the Terminal window, then press Enter.</p>
+<p id="msg"></p><code id="code"></code>
+<script>
+var p=new URLSearchParams(location.search);
+document.getElementById("msg").textContent=p.get("code")?"TikTok returned a login code. It is shown below only on your screen:":(p.get("error")?"TikTok returned an error: "+p.get("error"):"No login code found in this address.");
+if(p.get("code")){document.getElementById("code").textContent=location.href;}
+</script>
+</body></html>
